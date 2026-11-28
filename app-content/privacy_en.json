@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Summary",
+    "body": "MuslimaDaily is a free, ad-free app that helps Muslim women keep track of missed (qada) prayers and fasts, their menstrual and postpartum (nifas) cycle, prayer times, and the Hijri calendar.\n\nIn short:\n• There is no account. You don't sign up, and we have no server that stores your records.\n• Your menstrual, qada, and worship records are stored on your own phone.\n• Those records only leave your phone if you make a backup yourself, and that backup goes to storage you own (Google Drive, iCloud, or a file you choose).\n• No ads, no analytics, no tracking, no selling of data.\n\nSome features do need the internet, such as prayer times and announcements. Every one of those connections is explained below, including what is sent."
+  },
+  {
+    "title": "Who we are",
+    "body": "MuslimaDaily is developed by Hensatekno. This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.hensatekno.com.\n\nContact: [EMAIL KONTAK]\n\nEffective date: 28 November 2026"
+  },
+  {
+    "title": "Data stored on your phone",
+    "body": "What you record in the app is kept in a database on your phone:\n• menstrual and nifas records (including times);\n• prayer confirmations, qada debts you enter or that come from the estimation assistant, qada payment records, and fidyah records;\n• settings, such as language, your city or last location for prayer times, and reminders;\n• downloaded prayer times and the announcements inbox.\n\nWe (Hensatekno) do not receive, store, or see this data. There are no user accounts, and no server of ours stores user records."
+  },
+  {
+    "title": "Internet connections the app uses",
+    "body": "This is the complete list of outgoing connections, what each is for, and what is sent:\n• MyQuran prayer times (api.myquran.com): downloads the city list and monthly prayer times (Indonesian Ministry of Religious Affairs schedule). Only a city ID is sent, never coordinates.\n• Aladhan prayer times (api.aladhan.com): used outside Indonesia or when your city doesn't match the MyQuran list. Sent: coordinates rounded to two decimal places (about 1 km), month, year, and calculation method.\n• City name from location: if you allow location, the app reads your approximate (low-accuracy) location and uses the phone's built-in geocoding service (Google's on Android, Apple's on iOS) to turn coordinates into a city name. That built-in service may send the coordinates to Google or Apple. If you don't allow location, you can pick your city manually.\n• Official dates file and Support-menu display file (esarijal.github.io/muslimadailyrepo, on GitHub Pages): public JSON files, downloaded with a plain request that carries none of your data. They contain the official start dates of Ramadan, Shawwal, and Dhul-Hijjah, and whether the Support menu is shown.\n• Announcements via Firebase Cloud Messaging (Google): your phone gets an FCM token, and the app subscribes to topics by language and platform (pengumuman or pengumuman-en, plus android or ios). Google processes this token to deliver announcements. Announcements you receive are stored in the inbox on your phone.\n• QRIS donation (dpp-api.hensatekno.com): only when you choose to donate via QRIS. Only the donation amount and the app name (muslimadaily) are sent; the reply is a payment link. The SumoPod payment page then opens inside the app (Android) or in Safari (iOS). Anything you enter on the payment page is governed by the payment provider.\n• Sociabuzz and PayPal links open in your browser or their apps and are governed by their own policies. Bank account numbers in the Support menu are only copied; the app sends nothing.\n• Google Drive (www.googleapis.com): only if you choose to back up to Google Drive. See Backups.\n\nAs with any internet connection, the servers contacted receive your IP address and basic technical information from your phone. Your qada, menstrual, and worship data is never sent over any of the connections above. The app uses no ads, analytics, crash reporting, or third-party trackers."
+  },
+  {
+    "title": "Backups",
+    "body": "Backups are optional and only made when you tap “Back up now”. A backup contains: menstrual and nifas records, prayer confirmations, qada debts, payments, fidyah, and settings (including your saved city or location). App lock data is not included.\n\nBackup destinations you can choose:\n• Google Drive: the file is stored in the hidden app data folder of your own Google account. The app only requests the drive.appdata permission, so it cannot see any other files in your Drive, and it does not read your name or email.\n• iCloud (iPhone only): the file is stored in the app's own iCloud space in your Apple account.\n• File: you save or share the backup file to a place you choose yourself.\n\nTo keep things simple, backups are not locked with an extra password. The file is compressed JSON (.json.gz). This means its safety depends on your Google or Apple account, and Google or Apple, as the storage provider, could technically read its contents. A file you save yourself can be read by anyone who has that file.\n\nRestoring a backup replaces the data on your phone with the contents of the backup.\n\nSeparately from this backup feature, your phone's built-in backup (Android Auto Backup or iCloud device backup) may also store the app's data, depending on your phone settings. App lock data is not included."
+  },
+  {
+    "title": "Data from Google APIs",
+    "body": "MuslimaDaily uses Google APIs only for Google Drive backups, with the drive.appdata permission. This permission is used solely to save, read, and replace MuslimaDaily's backup files in the app data folder of your Drive. We do not receive those files on any server, do not use them for advertising, do not sell them, and do not pass them to anyone else.\n\nMuslimaDaily's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.\n\nFull policy: https://developers.google.com/terms/api-services-user-data-policy"
+  },
+  {
+    "title": "App lock",
+    "body": "The app lock (PIN or biometrics) is optional. Your PIN is never stored as is: only its hash is stored, in the phone's secure storage (Keychain on iOS, Keystore on Android). Fingerprint or face checks are done by the phone's system; the app only receives a success or failure answer.\n\nLock data is never sent anywhere and is not included in backups. The lock protects the app's screens; it does not encrypt the data on your phone."
+  },
+  {
+    "title": "Phone permissions",
+    "body": "• Location (optional): to use prayer times for where you are. Without it, pick your city manually.\n• Notifications (optional): for prayer and other reminders scheduled on your phone, and for announcements.\n• Face ID or fingerprint (optional): only to unlock the app."
+  },
+  {
+    "title": "Children",
+    "body": "MuslimaDaily is meant for Muslim women who have reached puberty and is not directed at children under 13. The app does not ask anyone for a name, email, or identity, and we do not collect personal data from any user, including children."
+  },
+  {
+    "title": "Deleting your data",
+    "body": "Because your data stays with you, you are in control:\n• On your phone: uninstall the app to delete all its data on the phone. If your phone's built-in backup is on, the data may come back when you reinstall.\n• Inside the app: when the app lock is on, the lock screen offers Forgot PIN → Delete all data.\n• Google Drive backup: open Google Drive on the web → Settings → Manage apps → MuslimaDaily → Options → Delete hidden app data. You can revoke access at myaccount.google.com/permissions.\n• iCloud backup: Settings → [your name] → iCloud → Manage Storage → MuslimaDaily → delete data.\n• Backup files you saved yourself: delete the file from wherever you stored it.\n\nWe don't store your records, so there is nothing on our side to delete. For questions about a donation you made, contact us at [EMAIL KONTAK]."
+  },
+  {
+    "title": "Changes to this policy",
+    "body": "If this policy changes, we will post the new version on this page with a new effective date. If the change is important, for example a new connection that sends data, we will announce it in the app."
+  },
+  {
+    "title": "Contact",
+    "body": "Questions or feedback about privacy? Contact Hensatekno at [EMAIL KONTAK]."
+  }
+]

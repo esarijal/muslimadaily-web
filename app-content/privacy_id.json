@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Ringkasan",
+    "body": "MuslimaDaily adalah aplikasi gratis tanpa iklan untuk membantu muslimah mencatat qada salat dan puasa, siklus haid dan nifas, jadwal salat, dan kalender hijriah.\n\nIntinya:\n• Tidak ada akun. Kamu tidak perlu mendaftar, dan kami tidak punya server yang menyimpan catatanmu.\n• Catatan haid, qada, dan ibadahmu disimpan di HP kamu sendiri.\n• Catatan itu hanya keluar dari HP kalau kamu sendiri membuat cadangan, dan cadangan itu masuk ke penyimpanan milikmu (Google Drive, iCloud, atau berkas yang kamu pilih).\n• Tidak ada iklan, analitik, pelacakan, atau penjualan data.\n\nBeberapa fitur memang butuh internet, misalnya jadwal salat dan pengumuman. Semua koneksi itu kami jelaskan satu per satu di bawah, termasuk apa yang dikirim."
+  },
+  {
+    "title": "Siapa kami",
+    "body": "MuslimaDaily dikembangkan oleh Hensatekno. Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.hensatekno.com.\n\nKontak: [EMAIL KONTAK]\n\nBerlaku sejak: 28 November 2026"
+  },
+  {
+    "title": "Data yang tersimpan di HP kamu",
+    "body": "Yang kamu catat di aplikasi disimpan di database di dalam HP kamu:\n• catatan haid dan nifas (termasuk jamnya);\n• jawaban konfirmasi salat, utang qada yang kamu isi atau hasil asisten perkiraan, catatan pembayaran qada, dan catatan fidyah;\n• pengaturan, misalnya bahasa, kota atau lokasi terakhir untuk jadwal salat, dan pengingat;\n• jadwal salat yang sudah diunduh, dan kotak masuk pengumuman.\n\nKami (Hensatekno) tidak menerima, menyimpan, atau melihat data ini. Tidak ada akun pengguna dan tidak ada server kami yang menyimpan catatan pengguna."
+  },
+  {
+    "title": "Koneksi internet yang dipakai aplikasi",
+    "body": "Ini daftar lengkap koneksi keluar dari aplikasi, untuk apa, dan apa yang dikirim:\n• Jadwal salat MyQuran (api.myquran.com): mengunduh daftar kota dan jadwal salat bulanan (jadwal Kemenag). Yang dikirim hanya ID kota, bukan koordinat.\n• Jadwal salat Aladhan (api.aladhan.com): dipakai di luar Indonesia atau kalau kotamu tidak cocok dengan daftar MyQuran. Yang dikirim: koordinat yang dibulatkan ke dua angka desimal (kira-kira 1 km), bulan, tahun, dan metode hitung.\n• Nama kota dari lokasi: kalau kamu mengizinkan lokasi, aplikasi membaca lokasi perkiraan (akurasi rendah) lalu memakai layanan geocoding bawaan HP (milik Google di Android, milik Apple di iOS) untuk mengubah koordinat menjadi nama kota. Layanan bawaan itu bisa mengirim koordinat ke Google atau Apple. Kalau kamu tidak mengizinkan lokasi, kamu bisa memilih kota secara manual.\n• Berkas tanggal resmi dan berkas tampilan menu Dukung (esarijal.github.io/muslimadailyrepo, di GitHub Pages): berkas JSON publik, diunduh dengan permintaan biasa tanpa data kamu. Isinya tanggal resmi awal Ramadan, Syawal, dan Dzulhijjah, serta apakah menu Dukung ditampilkan.\n• Pengumuman lewat Firebase Cloud Messaging (Google): HP kamu mendapat token FCM, lalu aplikasi berlangganan topik menurut bahasa dan platform (pengumuman atau pengumuman-en, serta android atau ios). Google memproses token ini untuk mengirim pengumuman. Isi pengumuman yang diterima disimpan di kotak masuk di HP kamu.\n• Donasi QRIS (dpp-api.hensatekno.com): hanya saat kamu memilih berdonasi lewat QRIS. Yang dikirim hanya nominal donasi dan nama aplikasi (muslimadaily); balasannya tautan pembayaran. Halaman pembayaran SumoPod lalu dibuka di dalam aplikasi (Android) atau di Safari (iOS). Data yang kamu isi di halaman pembayaran diatur oleh penyedia pembayaran.\n• Tautan Sociabuzz dan PayPal dibuka di browser atau aplikasi masing-masing dan diatur oleh kebijakan mereka. Nomor rekening di menu Dukung hanya disalin; aplikasi tidak mengirim apa pun.\n• Google Drive (www.googleapis.com): hanya kalau kamu memilih cadangan ke Google Drive. Lihat bagian Cadangan.\n\nSeperti koneksi internet pada umumnya, server yang dihubungi menerima alamat IP dan info teknis dasar dari HP kamu. Data qada, haid, dan ibadahmu tidak pernah dikirim lewat koneksi di atas. Aplikasi tidak memakai iklan, analitik, laporan crash, atau pelacak pihak ketiga."
+  },
+  {
+    "title": "Cadangan",
+    "body": "Cadangan bersifat pilihan dan hanya dibuat saat kamu menekan “Cadangkan sekarang”. Isinya: catatan haid dan nifas, konfirmasi salat, utang qada, pembayaran, fidyah, dan pengaturan (termasuk kota atau lokasi tersimpan). Data kunci aplikasi tidak ikut.\n\nTujuan cadangan yang bisa kamu pilih:\n• Google Drive: berkas disimpan di folder data aplikasi yang tersembunyi di akun Google milikmu. Aplikasi hanya meminta izin drive.appdata, jadi tidak bisa melihat berkas lain di Drive kamu, dan tidak membaca nama atau emailmu.\n• iCloud (khusus iPhone): berkas disimpan di ruang iCloud khusus aplikasi di akun Apple milikmu.\n• Berkas: kamu menyimpan atau membagikan berkas cadangan ke tempat yang kamu pilih sendiri.\n\nSupaya mudah dipakai, cadangan tidak dikunci dengan kata sandi tambahan. Berkasnya berupa JSON yang dimampatkan (.json.gz). Artinya, keamanannya bergantung pada akun Google atau Apple kamu, dan Google atau Apple sebagai penyedia penyimpanan secara teknis bisa membaca isinya. Berkas yang kamu simpan sendiri bisa dibaca siapa pun yang memegang berkas itu.\n\nMemulihkan cadangan akan mengganti data yang ada di HP dengan isi cadangan.\n\nDi luar fitur cadangan ini, cadangan bawaan HP (Auto Backup Android atau cadangan iCloud perangkat) bisa ikut menyimpan data aplikasi sesuai pengaturan HP kamu. Data kunci aplikasi tidak ikut."
+  },
+  {
+    "title": "Data dari Google API",
+    "body": "MuslimaDaily memakai Google API hanya untuk cadangan Google Drive, dengan izin drive.appdata. Izin ini dipakai semata untuk menyimpan, membaca, dan mengganti berkas cadangan MuslimaDaily di folder data aplikasi di Drive kamu. Kami tidak menerima berkas itu di server mana pun, tidak memakainya untuk iklan, tidak menjualnya, dan tidak meneruskannya ke pihak lain.\n\nMuslimaDaily's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.\n\nArtinya: penggunaan dan pemindahan informasi yang diterima MuslimaDaily dari Google API ke aplikasi lain akan mematuhi Kebijakan Data Pengguna Layanan Google API (Google API Services User Data Policy), termasuk persyaratan Penggunaan Terbatas (Limited Use).\n\nKebijakan lengkap: https://developers.google.com/terms/api-services-user-data-policy"
+  },
+  {
+    "title": "Kunci aplikasi",
+    "body": "Kunci aplikasi (PIN atau biometrik) bersifat pilihan. PIN tidak disimpan apa adanya: yang disimpan hanya hasil hash-nya, di penyimpanan aman HP (Keychain di iOS, Keystore di Android). Sidik jari atau wajah diperiksa oleh sistem HP; aplikasi hanya menerima jawaban berhasil atau gagal.\n\nData kunci tidak pernah dikirim ke mana pun dan tidak ikut dalam cadangan. Kunci melindungi tampilan aplikasi; data di HP tidak ikut dienkripsi olehnya."
+  },
+  {
+    "title": "Izin di HP",
+    "body": "• Lokasi (pilihan): untuk memilih jadwal salat yang sesuai tempatmu. Tanpa izin ini, pilih kota secara manual.\n• Notifikasi (pilihan): untuk pengingat salat dan lainnya yang dijadwalkan di HP, serta pengumuman.\n• Face ID atau sidik jari (pilihan): hanya untuk membuka kunci aplikasi."
+  },
+  {
+    "title": "Anak-anak",
+    "body": "MuslimaDaily ditujukan untuk muslimah yang sudah baligh dan tidak ditujukan untuk anak di bawah 13 tahun. Aplikasi tidak meminta nama, email, atau identitas siapa pun, dan kami tidak mengumpulkan data pribadi dari pengguna mana pun, termasuk anak-anak."
+  },
+  {
+    "title": "Menghapus data",
+    "body": "Karena datamu ada di tempatmu sendiri, kamu yang memegang kendali:\n• Di HP: copot (uninstall) aplikasi untuk menghapus semua data di HP. Kalau cadangan bawaan HP aktif, data bisa kembali saat aplikasi dipasang lagi.\n• Di dalam aplikasi: bila kunci aplikasi aktif, layar kunci menyediakan Lupa PIN → Hapus semua data.\n• Cadangan Google Drive: buka Google Drive di web → Setelan → Kelola aplikasi → MuslimaDaily → Opsi → Hapus data aplikasi tersembunyi. Izin akses bisa dicabut di myaccount.google.com/permissions.\n• Cadangan iCloud: Pengaturan → [nama kamu] → iCloud → Kelola Penyimpanan → MuslimaDaily → hapus data.\n• Berkas cadangan yang kamu simpan sendiri: hapus berkasnya dari tempat kamu menyimpannya.\n\nKami tidak menyimpan catatanmu, jadi tidak ada data di pihak kami yang perlu dihapus. Untuk pertanyaan tentang donasi yang pernah kamu lakukan, hubungi kami di [EMAIL KONTAK]."
+  },
+  {
+    "title": "Perubahan kebijakan",
+    "body": "Kalau kebijakan ini berubah, versi terbarunya kami pasang di halaman ini dengan tanggal berlaku yang baru. Kalau perubahannya penting, misalnya ada koneksi baru yang mengirim data, kami akan memberitahukannya lewat aplikasi."
+  },
+  {
+    "title": "Kontak",
+    "body": "Ada pertanyaan atau masukan soal privasi? Hubungi Hensatekno di [EMAIL KONTAK]."
+  }
+]
