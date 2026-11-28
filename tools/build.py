@@ -17,7 +17,7 @@ import content as c  # noqa: E402
 _URL = re.compile(r"(https://[^\s]+?|myaccount\.google\.com/permissions)(?=[.,;:)]?(?:\s|$))")
 
 
-def inline(text):
+def inline(text, lang="id"):
     """Escape HTML lalu jadikan URL tautan."""
     out = []
     pos = 0
@@ -30,21 +30,25 @@ def inline(text):
     out.append(html.escape(text[pos:]))
     s = "".join(out)
     if c.GOOGLE_STATEMENT_EN in text:
+        name = "Google API Services User Data Policy"
+        linked = html.escape(c.GOOGLE_STATEMENT_EN).replace(
+            name, '<a href="%s" rel="noopener">%s</a>' % (html.escape(c.GOOGLE_POLICY_URL), name))
+        attr = ' lang="en"' if lang != "en" else ""
         s = s.replace(html.escape(c.GOOGLE_STATEMENT_EN),
-                      '<strong lang="en">%s</strong>' % html.escape(c.GOOGLE_STATEMENT_EN))
+                      '<strong class="google-statement"%s>%s</strong>' % (attr, linked))
     return s
 
 
-def body_html(body):
+def body_html(body, lang):
     parts = []
     for para in body.split("\n\n"):
         lines = para.split("\n")
         intro = [l for l in lines if not l.startswith("• ")]
         items = [l[2:] for l in lines if l.startswith("• ")]
         if intro:
-            parts.append("<p>%s</p>" % "<br>".join(inline(l) for l in intro))
+            parts.append("<p>%s</p>" % "<br>".join(inline(l, lang) for l in intro))
         if items:
-            parts.append("<ul>\n%s\n</ul>" % "\n".join("  <li>%s</li>" % inline(i) for i in items))
+            parts.append("<ul>\n%s\n</ul>" % "\n".join("  <li>%s</li>" % inline(i, lang) for i in items))
     return "\n".join(parts)
 
 
@@ -92,9 +96,6 @@ def page(lang, title, description, switch_href, main, home_href="index.html"):
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&amp;display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -145,7 +146,7 @@ def doc_main(lang, heading, sections):
     )
     secs = "\n".join(
         '<section id="%s">\n<h2>%s</h2>\n%s\n</section>'
-        % (slug(s["title"]), html.escape(s["title"]), body_html(s["body"]))
+        % (slug(s["title"]), html.escape(s["title"]), body_html(s["body"], lang))
         for s in sections
     )
     return """<h1>{heading}</h1>

@@ -14,8 +14,8 @@ CONTACT = "[EMAIL KONTAK]"
 GOOGLE_POLICY_URL = "https://developers.google.com/terms/api-services-user-data-policy"
 
 GOOGLE_STATEMENT_EN = (
-    "MuslimaDaily's use and transfer of information received from Google APIs "
-    "to any other app will adhere to the Google API Services User Data Policy, "
+    "MuslimaDaily's use and transfer to any other app of information received "
+    "from Google APIs will adhere to the Google API Services User Data Policy, "
     "including the Limited Use requirements."
 )
 
@@ -30,7 +30,7 @@ PRIVACY_ID = [
             "Intinya:\n"
             "• Tidak ada akun. Kamu tidak perlu mendaftar, dan kami tidak punya server yang menyimpan catatanmu.\n"
             "• Catatan haid, qada, dan ibadahmu disimpan di HP kamu sendiri.\n"
-            "• Catatan itu hanya keluar dari HP kalau kamu sendiri membuat cadangan, dan cadangan itu masuk ke penyimpanan milikmu (Google Drive, iCloud, atau berkas yang kamu pilih).\n"
+            "• Catatan itu hanya keluar dari HP kalau kamu sendiri membuat cadangan ke penyimpanan milikmu (Google Drive, iCloud, atau berkas yang kamu pilih), atau lewat cadangan bawaan HP (Auto Backup Android/iCloud) kalau fitur itu aktif di HP kamu.\n"
             "• Tidak ada iklan, analitik, pelacakan, atau penjualan data.\n\n"
             "Beberapa fitur memang butuh internet, misalnya jadwal salat dan pengumuman. Semua koneksi itu kami jelaskan satu per satu di bawah, termasuk apa yang dikirim."
         ),
@@ -38,7 +38,7 @@ PRIVACY_ID = [
     {
         "title": "Siapa kami",
         "body": (
-            "MuslimaDaily dikembangkan oleh Hensatekno. Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.hensatekno.com.\n\n"
+            "MuslimaDaily dikembangkan oleh Hensatekno. Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.hensatekno.com. Situs ini di-hosting GitHub Pages, yang mencatat alamat IP pengunjung untuk keperluan teknis. Situs ini tidak memakai cookie, analitik, atau pelacak.\n\n"
             "Kontak: " + CONTACT + "\n\n"
             "Berlaku sejak: " + EFFECTIVE_ID
         ),
@@ -59,14 +59,14 @@ PRIVACY_ID = [
         "body": (
             "Ini daftar lengkap koneksi keluar dari aplikasi, untuk apa, dan apa yang dikirim:\n"
             "• Jadwal salat MyQuran (api.myquran.com): mengunduh daftar kota dan jadwal salat bulanan (jadwal Kemenag). Yang dikirim hanya ID kota, bukan koordinat.\n"
-            "• Jadwal salat Aladhan (api.aladhan.com): dipakai di luar Indonesia atau kalau kotamu tidak cocok dengan daftar MyQuran. Yang dikirim: koordinat yang dibulatkan ke dua angka desimal (kira-kira 1 km), bulan, tahun, dan metode hitung.\n"
+            "• Jadwal salat Aladhan (api.aladhan.com): dipakai di luar Indonesia kalau kotamu tidak cocok dengan daftar MyQuran, atau saat MyQuran gagal. Yang dikirim: koordinat yang dibulatkan ke dua angka desimal (kira-kira 1 km), bulan, tahun, dan metode hitung.\n"
             "• Nama kota dari lokasi: kalau kamu mengizinkan lokasi, aplikasi membaca lokasi perkiraan (akurasi rendah) lalu memakai layanan geocoding bawaan HP (milik Google di Android, milik Apple di iOS) untuk mengubah koordinat menjadi nama kota. Layanan bawaan itu bisa mengirim koordinat ke Google atau Apple. Kalau kamu tidak mengizinkan lokasi, kamu bisa memilih kota secara manual.\n"
-            "• Berkas tanggal resmi dan berkas tampilan menu Dukung (esarijal.github.io/muslimadailyrepo, di GitHub Pages): berkas JSON publik, diunduh dengan permintaan biasa tanpa data kamu. Isinya tanggal resmi awal Ramadan, Syawal, dan Dzulhijjah, serta apakah menu Dukung ditampilkan.\n"
-            "• Pengumuman lewat Firebase Cloud Messaging (Google): HP kamu mendapat token FCM, lalu aplikasi berlangganan topik menurut bahasa dan platform (pengumuman atau pengumuman-en, serta android atau ios). Google memproses token ini untuk mengirim pengumuman. Isi pengumuman yang diterima disimpan di kotak masuk di HP kamu.\n"
-            "• Donasi QRIS (dpp-api.hensatekno.com): hanya saat kamu memilih berdonasi lewat QRIS. Yang dikirim hanya nominal donasi dan nama aplikasi (muslimadaily); balasannya tautan pembayaran. Halaman pembayaran SumoPod lalu dibuka di dalam aplikasi (Android) atau di Safari (iOS). Data yang kamu isi di halaman pembayaran diatur oleh penyedia pembayaran.\n"
-            "• Tautan Sociabuzz dan PayPal dibuka di browser atau aplikasi masing-masing dan diatur oleh kebijakan mereka. Nomor rekening di menu Dukung hanya disalin; aplikasi tidak mengirim apa pun.\n"
+            "• Berkas tanggal resmi dan berkas tampilan menu Dukung (esarijal.github.io/muslimadailyrepo, di GitHub Pages): berkas JSON publik, diunduh dengan permintaan biasa tanpa data kamu. Isinya tanggal resmi awal Ramadan, Syawal, dan Dzulhijjah, serta apakah menu Dukung ditampilkan. Nama berkas Dukung memuat bahasa dan platform aplikasi (misalnya dukung-id-android.json), jadi permintaannya menunjukkan bahasa dan platform itu.\n"
+            "• Pengumuman lewat Firebase Cloud Messaging (Google): setiap kali aplikasi dibuka, HP kamu mendapat token FCM dan aplikasi berlangganan topik menurut bahasa dan platform (pengumuman atau pengumuman-en, serta android atau ios). Ini terjadi juga saat izin notifikasi tidak diberikan. Google memproses token ini untuk mengirim pengumuman. Isi pengumuman yang diterima disimpan di kotak masuk di HP kamu.\n"
+            "• Donasi QRIS (dpp-api.hensatekno.com): hanya saat kamu memilih berdonasi lewat QRIS. Yang dikirim hanya nominal donasi dan nama aplikasi (muslimadaily); balasannya tautan pembayaran. Server donasi kami menyimpan catatan transaksi (nominal, waktu, status), tanpa nama atau kontakmu. Halaman pembayaran SumoPod lalu dibuka di dalam aplikasi (Android) atau di browser (iOS). Data yang kamu isi di halaman pembayaran diatur oleh penyedia pembayaran.\n"
+            "• Tautan Sociabuzz dan PayPal dibuka di browser atau aplikasi masing-masing dan diatur oleh kebijakan mereka. Tautan di dalam pengumuman juga dibuka di browser saat kamu mengetuknya. Nomor rekening di menu Dukung hanya disalin; aplikasi tidak mengirim apa pun.\n"
             "• Google Drive (www.googleapis.com): hanya kalau kamu memilih cadangan ke Google Drive. Lihat bagian Cadangan.\n\n"
-            "Seperti koneksi internet pada umumnya, server yang dihubungi menerima alamat IP dan info teknis dasar dari HP kamu. Data qada, haid, dan ibadahmu tidak pernah dikirim lewat koneksi di atas. Aplikasi tidak memakai iklan, analitik, laporan crash, atau pelacak pihak ketiga."
+            "Seperti koneksi internet pada umumnya, server yang dihubungi menerima alamat IP dan info teknis dasar dari HP kamu. Data qada, haid, dan ibadahmu tidak pernah dikirim lewat koneksi di atas, kecuali berkas cadangan yang kamu kirim sendiri ke Google Drive. Aplikasi tidak memakai iklan, analitik, laporan crash, atau pelacak pihak ketiga."
         ),
     },
     {
@@ -79,13 +79,13 @@ PRIVACY_ID = [
             "• Berkas: kamu menyimpan atau membagikan berkas cadangan ke tempat yang kamu pilih sendiri.\n\n"
             "Supaya mudah dipakai, cadangan tidak dikunci dengan kata sandi tambahan. Berkasnya berupa JSON yang dimampatkan (.json.gz). Artinya, keamanannya bergantung pada akun Google atau Apple kamu, dan Google atau Apple sebagai penyedia penyimpanan secara teknis bisa membaca isinya. Berkas yang kamu simpan sendiri bisa dibaca siapa pun yang memegang berkas itu.\n\n"
             "Memulihkan cadangan akan mengganti data yang ada di HP dengan isi cadangan.\n\n"
-            "Di luar fitur cadangan ini, cadangan bawaan HP (Auto Backup Android atau cadangan iCloud perangkat) bisa ikut menyimpan data aplikasi sesuai pengaturan HP kamu. Data kunci aplikasi tidak ikut."
+            "Di luar fitur cadangan ini, cadangan bawaan HP (Auto Backup Android atau cadangan iCloud perangkat) bisa ikut menyimpan data aplikasi sesuai pengaturan HP kamu. PIN kunci aplikasi tidak ikut."
         ),
     },
     {
         "title": "Data dari Google API",
         "body": (
-            "MuslimaDaily memakai Google API hanya untuk cadangan Google Drive, dengan izin drive.appdata. Izin ini dipakai semata untuk menyimpan, membaca, dan mengganti berkas cadangan MuslimaDaily di folder data aplikasi di Drive kamu. Kami tidak menerima berkas itu di server mana pun, tidak memakainya untuk iklan, tidak menjualnya, dan tidak meneruskannya ke pihak lain.\n\n"
+            "MuslimaDaily memakai Google API hanya untuk cadangan Google Drive, dengan izin drive.appdata. Izin ini dipakai semata untuk menyimpan, membaca, dan mengganti berkas cadangan MuslimaDaily di folder data aplikasi di Drive kamu. Kami tidak menerima berkas itu di server mana pun, tidak memakainya untuk iklan, tidak menjualnya, tidak meneruskannya ke pihak lain, dan tidak ada orang yang membaca isi cadanganmu.\n\n"
             + GOOGLE_STATEMENT_EN + "\n\n"
             "Artinya: penggunaan dan pemindahan informasi yang diterima MuslimaDaily dari Google API ke aplikasi lain akan mematuhi Kebijakan Data Pengguna Layanan Google API (Google API Services User Data Policy), termasuk persyaratan Penggunaan Terbatas (Limited Use).\n\n"
             "Kebijakan lengkap: " + GOOGLE_POLICY_URL
@@ -119,9 +119,9 @@ PRIVACY_ID = [
             "• Di HP: copot (uninstall) aplikasi untuk menghapus semua data di HP. Kalau cadangan bawaan HP aktif, data bisa kembali saat aplikasi dipasang lagi.\n"
             "• Di dalam aplikasi: bila kunci aplikasi aktif, layar kunci menyediakan Lupa PIN → Hapus semua data.\n"
             "• Cadangan Google Drive: buka Google Drive di web → Setelan → Kelola aplikasi → MuslimaDaily → Opsi → Hapus data aplikasi tersembunyi. Izin akses bisa dicabut di myaccount.google.com/permissions.\n"
-            "• Cadangan iCloud: Pengaturan → [nama kamu] → iCloud → Kelola Penyimpanan → MuslimaDaily → hapus data.\n"
+            "• Cadangan iCloud: Pengaturan → [nama kamu] → iCloud → Kelola Penyimpanan Akun → MuslimaDaily → hapus data (nama menu bisa sedikit berbeda tergantung versi iOS).\n"
             "• Berkas cadangan yang kamu simpan sendiri: hapus berkasnya dari tempat kamu menyimpannya.\n\n"
-            "Kami tidak menyimpan catatanmu, jadi tidak ada data di pihak kami yang perlu dihapus. Untuk pertanyaan tentang donasi yang pernah kamu lakukan, hubungi kami di " + CONTACT + "."
+            "Kami tidak menyimpan catatanmu, jadi tidak ada catatan ibadah atau haid di pihak kami. Server donasi hanya menyimpan catatan transaksi donasi QRIS (nominal, waktu, status), tanpa nama atau kontakmu. Untuk pertanyaan tentang donasi yang pernah kamu lakukan, hubungi kami di " + CONTACT + "."
         ),
     },
     {
@@ -149,7 +149,7 @@ PRIVACY_EN = [
             "In short:\n"
             "• There is no account. You don't sign up, and we have no server that stores your records.\n"
             "• Your menstrual, qada, and worship records are stored on your own phone.\n"
-            "• Those records only leave your phone if you make a backup yourself, and that backup goes to storage you own (Google Drive, iCloud, or a file you choose).\n"
+            "• Those records only leave your phone if you make a backup yourself to storage you own (Google Drive, iCloud, or a file you choose), or through your phone's built-in backup (Android Auto Backup/iCloud) if that feature is on.\n"
             "• No ads, no analytics, no tracking, no selling of data.\n\n"
             "Some features do need the internet, such as prayer times and announcements. Every one of those connections is explained below, including what is sent."
         ),
@@ -157,7 +157,7 @@ PRIVACY_EN = [
     {
         "title": "Who we are",
         "body": (
-            "MuslimaDaily is developed by Hensatekno. This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.hensatekno.com.\n\n"
+            "MuslimaDaily is developed by Hensatekno. This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.hensatekno.com. This site is hosted on GitHub Pages, which logs visitors' IP addresses for technical purposes. The site uses no cookies, analytics, or trackers.\n\n"
             "Contact: " + CONTACT + "\n\n"
             "Effective date: " + EFFECTIVE_EN
         ),
@@ -178,14 +178,14 @@ PRIVACY_EN = [
         "body": (
             "This is the complete list of outgoing connections, what each is for, and what is sent:\n"
             "• MyQuran prayer times (api.myquran.com): downloads the city list and monthly prayer times (Indonesian Ministry of Religious Affairs schedule). Only a city ID is sent, never coordinates.\n"
-            "• Aladhan prayer times (api.aladhan.com): used outside Indonesia or when your city doesn't match the MyQuran list. Sent: coordinates rounded to two decimal places (about 1 km), month, year, and calculation method.\n"
+            "• Aladhan prayer times (api.aladhan.com): used outside Indonesia when your city doesn't match the MyQuran list, or when MyQuran fails. Sent: coordinates rounded to two decimal places (about 1 km), month, year, and calculation method.\n"
             "• City name from location: if you allow location, the app reads your approximate (low-accuracy) location and uses the phone's built-in geocoding service (Google's on Android, Apple's on iOS) to turn coordinates into a city name. That built-in service may send the coordinates to Google or Apple. If you don't allow location, you can pick your city manually.\n"
-            "• Official dates file and Support-menu display file (esarijal.github.io/muslimadailyrepo, on GitHub Pages): public JSON files, downloaded with a plain request that carries none of your data. They contain the official start dates of Ramadan, Shawwal, and Dhul-Hijjah, and whether the Support menu is shown.\n"
-            "• Announcements via Firebase Cloud Messaging (Google): your phone gets an FCM token, and the app subscribes to topics by language and platform (pengumuman or pengumuman-en, plus android or ios). Google processes this token to deliver announcements. Announcements you receive are stored in the inbox on your phone.\n"
-            "• QRIS donation (dpp-api.hensatekno.com): only when you choose to donate via QRIS. Only the donation amount and the app name (muslimadaily) are sent; the reply is a payment link. The SumoPod payment page then opens inside the app (Android) or in Safari (iOS). Anything you enter on the payment page is governed by the payment provider.\n"
-            "• Sociabuzz and PayPal links open in your browser or their apps and are governed by their own policies. Bank account numbers in the Support menu are only copied; the app sends nothing.\n"
+            "• Official dates file and Support-menu display file (esarijal.github.io/muslimadailyrepo, on GitHub Pages): public JSON files, downloaded with a plain request that carries none of your data. They contain the official start dates of Ramadan, Shawwal, and Dhul-Hijjah, and whether the Support menu is shown. The Support file name includes the app language and platform (for example dukung-en-ios.json), so the request reveals that language and platform.\n"
+            "• Announcements via Firebase Cloud Messaging (Google): each time the app starts, your phone gets an FCM token and the app subscribes to topics by language and platform (pengumuman or pengumuman-en, plus android or ios). This happens even if notification permission is not granted. Google processes this token to deliver announcements. Announcements you receive are stored in the inbox on your phone.\n"
+            "• QRIS donation (dpp-api.hensatekno.com): only when you choose to donate via QRIS. Only the donation amount and the app name (muslimadaily) are sent; the reply is a payment link. Our donation server keeps a transaction record (amount, time, status), without your name or contact details. The SumoPod payment page then opens inside the app (Android) or in your browser (iOS). Anything you enter on the payment page is governed by the payment provider.\n"
+            "• Sociabuzz and PayPal links open in your browser or their apps and are governed by their own policies. Links inside announcements also open in your browser when you tap them. Bank account numbers in the Support menu are only copied; the app sends nothing.\n"
             "• Google Drive (www.googleapis.com): only if you choose to back up to Google Drive. See Backups.\n\n"
-            "As with any internet connection, the servers contacted receive your IP address and basic technical information from your phone. Your qada, menstrual, and worship data is never sent over any of the connections above. The app uses no ads, analytics, crash reporting, or third-party trackers."
+            "As with any internet connection, the servers contacted receive your IP address and basic technical information from your phone. Your qada, menstrual, and worship data is never sent over any of the connections above, except the backup file you send to Google Drive yourself. The app uses no ads, analytics, crash reporting, or third-party trackers."
         ),
     },
     {
@@ -198,13 +198,13 @@ PRIVACY_EN = [
             "• File: you save or share the backup file to a place you choose yourself.\n\n"
             "To keep things simple, backups are not locked with an extra password. The file is compressed JSON (.json.gz). This means its safety depends on your Google or Apple account, and Google or Apple, as the storage provider, could technically read its contents. A file you save yourself can be read by anyone who has that file.\n\n"
             "Restoring a backup replaces the data on your phone with the contents of the backup.\n\n"
-            "Separately from this backup feature, your phone's built-in backup (Android Auto Backup or iCloud device backup) may also store the app's data, depending on your phone settings. App lock data is not included."
+            "Separately from this backup feature, your phone's built-in backup (Android Auto Backup or iCloud device backup) may also store the app's data, depending on your phone settings. The app lock PIN is not included."
         ),
     },
     {
         "title": "Data from Google APIs",
         "body": (
-            "MuslimaDaily uses Google APIs only for Google Drive backups, with the drive.appdata permission. This permission is used solely to save, read, and replace MuslimaDaily's backup files in the app data folder of your Drive. We do not receive those files on any server, do not use them for advertising, do not sell them, and do not pass them to anyone else.\n\n"
+            "MuslimaDaily uses Google APIs only for Google Drive backups, with the drive.appdata permission. This permission is used solely to save, read, and replace MuslimaDaily's backup files in the app data folder of your Drive. We do not receive those files on any server, do not use them for advertising, do not sell them, do not pass them to anyone else, and no person reads your backups.\n\n"
             + GOOGLE_STATEMENT_EN + "\n\n"
             "Full policy: " + GOOGLE_POLICY_URL
         ),
@@ -237,9 +237,9 @@ PRIVACY_EN = [
             "• On your phone: uninstall the app to delete all its data on the phone. If your phone's built-in backup is on, the data may come back when you reinstall.\n"
             "• Inside the app: when the app lock is on, the lock screen offers Forgot PIN → Delete all data.\n"
             "• Google Drive backup: open Google Drive on the web → Settings → Manage apps → MuslimaDaily → Options → Delete hidden app data. You can revoke access at myaccount.google.com/permissions.\n"
-            "• iCloud backup: Settings → [your name] → iCloud → Manage Storage → MuslimaDaily → delete data.\n"
+            "• iCloud backup: Settings → [your name] → iCloud → Manage Account Storage → MuslimaDaily → delete data (menu names may differ slightly depending on your iOS version).\n"
             "• Backup files you saved yourself: delete the file from wherever you stored it.\n\n"
-            "We don't store your records, so there is nothing on our side to delete. For questions about a donation you made, contact us at " + CONTACT + "."
+            "We don't store your records, so there are no worship or menstrual records on our side. The donation server only keeps QRIS donation transaction records (amount, time, status), without your name or contact details. For questions about a donation you made, contact us at " + CONTACT + "."
         ),
     },
     {
@@ -276,7 +276,7 @@ TERMS_ID = [
     {
         "title": "Konten keagamaan",
         "body": (
-            "Aturan dan penjelasan fiqh di aplikasi adalah panduan yang merujuk pada fatwa Syaikh Abdul Aziz bin Baz dan Syaikh Muhammad bin Shalih al-Utsaimin. Panduan ini tidak menggantikan bimbingan ulama.\n\n"
+            "Aturan dan penjelasan fiqh di aplikasi adalah panduan yang merujuk pada fatwa Syaikh Abdul Aziz bin Baz dan Syaikh Muhammad bin Shalih Al-Utsaimin. Panduan ini tidak menggantikan bimbingan ulama.\n\n"
             "Keadaan setiap orang bisa berbeda. Untuk kasus pribadimu, pastikan kembali kepada ustadz atau ustadzah yang kamu percaya.\n\n"
             "Jadwal salat dan tanggal hijriah adalah perkiraan dari sumber yang disebut di kebijakan privasi. Untuk awal Ramadan, Syawal, dan Dzulhijjah, ikuti penetapan resmi di negerimu."
         ),

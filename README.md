@@ -4,8 +4,8 @@ Situs publik aplikasi **MuslimaDaily** (Hensatekno): beranda, kebijakan privasi,
 dalam Bahasa Indonesia dan English. Dipakai untuk verifikasi layar persetujuan OAuth Google dan halaman
 toko aplikasi. Alamat tujuan: **https://muslimadaily.hensatekno.com**
 
-HTML/CSS statis biasa: tanpa JavaScript, tanpa analitik atau pelacak. Satu-satunya sumber luar adalah
-CSS Google Fonts (Nunito Sans).
+HTML/CSS statis biasa: tanpa JavaScript, tanpa analitik atau pelacak, tanpa sumber luar (huruf memakai
+font sistem perangkat, bukan Google Fonts).
 
 ## Isi
 
