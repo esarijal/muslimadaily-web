@@ -73,10 +73,8 @@
   <li>Jadwal salat MyQuran (api.myquran.com): mengunduh daftar kota dan jadwal salat bulanan (jadwal Kemenag). Yang dikirim hanya ID kota, bukan koordinat.</li>
   <li>Jadwal salat Aladhan (api.aladhan.com): dipakai di luar Indonesia kalau kotamu tidak cocok dengan daftar MyQuran, atau saat MyQuran gagal. Yang dikirim: koordinat yang dibulatkan ke dua angka desimal (kira-kira 1 km), bulan, tahun, dan metode hitung.</li>
   <li>Nama kota dari lokasi: kalau kamu mengizinkan lokasi, aplikasi membaca lokasi perkiraan (akurasi rendah) lalu memakai layanan geocoding bawaan HP (milik Google di Android, milik Apple di iOS) untuk mengubah koordinat menjadi nama kota. Layanan bawaan itu bisa mengirim koordinat ke Google atau Apple. Kalau kamu tidak mengizinkan lokasi, kamu bisa memilih kota secara manual.</li>
-  <li>Berkas tanggal resmi dan berkas tampilan menu Dukung (esarijal.github.io/muslimadailyrepo, di GitHub Pages): berkas JSON publik, diunduh dengan permintaan biasa tanpa data kamu. Isinya tanggal resmi awal Ramadan, Syawal, dan Dzulhijjah, serta apakah menu Dukung ditampilkan. Nama berkas Dukung memuat bahasa dan platform aplikasi (misalnya dukung-id-android.json), jadi permintaannya menunjukkan bahasa dan platform itu.</li>
+  <li>Berkas tanggal resmi (esarijal.github.io/muslimadailyrepo, di GitHub Pages): berkas JSON publik, diunduh dengan permintaan biasa tanpa data kamu. Isinya tanggal resmi awal Ramadan, Syawal, dan Dzulhijjah</li>
   <li>Pengumuman lewat Firebase Cloud Messaging (Google): setiap kali aplikasi dibuka, HP kamu mendapat token FCM dan aplikasi berlangganan topik menurut bahasa dan platform (pengumuman atau pengumuman-en, serta android atau ios). Ini terjadi juga saat izin notifikasi tidak diberikan. Google memproses token ini untuk mengirim pengumuman. Isi pengumuman yang diterima disimpan di kotak masuk di HP kamu.</li>
-  <li>Donasi QRIS (dpp-api.hensatekno.com): hanya saat kamu memilih berdonasi lewat QRIS. Yang dikirim hanya nominal donasi dan nama aplikasi (muslimadaily); balasannya tautan pembayaran. Server donasi kami menyimpan catatan transaksi (nominal, waktu, status), tanpa nama atau kontakmu. Halaman pembayaran SumoPod lalu dibuka di dalam aplikasi (Android) atau di browser (iOS). Data yang kamu isi di halaman pembayaran diatur oleh penyedia pembayaran.</li>
-  <li>Tautan Sociabuzz dan PayPal dibuka di browser atau aplikasi masing-masing dan diatur oleh kebijakan mereka. Tautan di dalam pengumuman juga dibuka di browser saat kamu mengetuknya. Nomor rekening di menu Dukung hanya disalin; aplikasi tidak mengirim apa pun.</li>
   <li>Google Drive (www.googleapis.com): hanya kalau kamu memilih cadangan ke Google Drive. Lihat bagian Cadangan.</li>
 </ul>
 <p>Seperti koneksi internet pada umumnya, server yang dihubungi menerima alamat IP dan info teknis dasar dari HP kamu. Data qada, haid, dan ibadahmu tidak pernah dikirim lewat koneksi di atas, kecuali berkas cadangan yang kamu kirim sendiri ke Google Drive. Aplikasi tidak memakai iklan, analitik, laporan crash, atau pelacak pihak ketiga.</p>
@@ -128,7 +126,7 @@
   <li>Cadangan iCloud: Pengaturan → [nama kamu] → iCloud → Kelola Penyimpanan Akun → MuslimaDaily → hapus data (nama menu bisa sedikit berbeda tergantung versi iOS).</li>
   <li>Berkas cadangan yang kamu simpan sendiri: hapus berkasnya dari tempat kamu menyimpannya.</li>
 </ul>
-<p>Kami tidak menyimpan catatanmu, jadi tidak ada catatan ibadah atau haid di pihak kami. Server donasi hanya menyimpan catatan transaksi donasi QRIS (nominal, waktu, status), tanpa nama atau kontakmu. Untuk pertanyaan tentang donasi yang pernah kamu lakukan, hubungi kami di [EMAIL KONTAK].</p>
+<p>Kami tidak menyimpan catatanmu, jadi tidak ada catatan ibadah atau haid di pihak kami.</p>
 </section>
 <section id="perubahan-kebijakan">
 <h2>Perubahan kebijakan</h2>

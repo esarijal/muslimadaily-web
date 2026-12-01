@@ -73,10 +73,8 @@
   <li>MyQuran prayer times (api.myquran.com): downloads the city list and monthly prayer times (Indonesian Ministry of Religious Affairs schedule). Only a city ID is sent, never coordinates.</li>
   <li>Aladhan prayer times (api.aladhan.com): used outside Indonesia when your city doesn&#x27;t match the MyQuran list, or when MyQuran fails. Sent: coordinates rounded to two decimal places (about 1 km), month, year, and calculation method.</li>
   <li>City name from location: if you allow location, the app reads your approximate (low-accuracy) location and uses the phone&#x27;s built-in geocoding service (Google&#x27;s on Android, Apple&#x27;s on iOS) to turn coordinates into a city name. That built-in service may send the coordinates to Google or Apple. If you don&#x27;t allow location, you can pick your city manually.</li>
-  <li>Official dates file and Support-menu display file (esarijal.github.io/muslimadailyrepo, on GitHub Pages): public JSON files, downloaded with a plain request that carries none of your data. They contain the official start dates of Ramadan, Shawwal, and Dhul-Hijjah, and whether the Support menu is shown. The Support file name includes the app language and platform (for example dukung-en-ios.json), so the request reveals that language and platform.</li>
+  <li>Official dates file (esarijal.github.io/muslimadailyrepo, on GitHub Pages): public JSON files, downloaded with a plain request that carries none of your data. They contain the official start dates of Ramadan, Shawwal, and Dhul-Hijjah.</li>
   <li>Announcements via Firebase Cloud Messaging (Google): each time the app starts, your phone gets an FCM token and the app subscribes to topics by language and platform (pengumuman or pengumuman-en, plus android or ios). This happens even if notification permission is not granted. Google processes this token to deliver announcements. Announcements you receive are stored in the inbox on your phone.</li>
-  <li>QRIS donation (dpp-api.hensatekno.com): only when you choose to donate via QRIS. Only the donation amount and the app name (muslimadaily) are sent; the reply is a payment link. Our donation server keeps a transaction record (amount, time, status), without your name or contact details. The SumoPod payment page then opens inside the app (Android) or in your browser (iOS). Anything you enter on the payment page is governed by the payment provider.</li>
-  <li>Sociabuzz and PayPal links open in your browser or their apps and are governed by their own policies. Links inside announcements also open in your browser when you tap them. Bank account numbers in the Support menu are only copied; the app sends nothing.</li>
   <li>Google Drive (www.googleapis.com): only if you choose to back up to Google Drive. See Backups.</li>
 </ul>
 <p>As with any internet connection, the servers contacted receive your IP address and basic technical information from your phone. Your qada, menstrual, and worship data is never sent over any of the connections above, except the backup file you send to Google Drive yourself. The app uses no ads, analytics, crash reporting, or third-party trackers.</p>
@@ -127,7 +125,7 @@
   <li>iCloud backup: Settings → [your name] → iCloud → Manage Account Storage → MuslimaDaily → delete data (menu names may differ slightly depending on your iOS version).</li>
   <li>Backup files you saved yourself: delete the file from wherever you stored it.</li>
 </ul>
-<p>We don&#x27;t store your records, so there are no worship or menstrual records on our side. The donation server only keeps QRIS donation transaction records (amount, time, status), without your name or contact details. For questions about a donation you made, contact us at [EMAIL KONTAK].</p>
+<p>We don&#x27;t store your records, so there are no worship or menstrual records on our side.</p>
 </section>
 <section id="changes-to-this-policy">
 <h2>Changes to this policy</h2>
