@@ -1,8 +1,8 @@
 # muslimadaily-web
 
-Situs publik aplikasi **MuslimaDaily** (Hensatekno): beranda, kebijakan privasi, dan syarat penggunaan,
+Situs publik aplikasi **MuslimaDaily** (PT Hensa Teknologi Berkah / Hensatekno): beranda, kebijakan privasi, dan syarat penggunaan,
 dalam Bahasa Indonesia dan English. Dipakai untuk verifikasi layar persetujuan OAuth Google dan halaman
-toko aplikasi. Alamat tujuan: **https://muslimadaily.hensatekno.com**
+toko aplikasi. Alamat tujuan: **https://muslimadaily.web.id**
 
 HTML/CSS statis biasa: tanpa JavaScript, tanpa analitik atau pelacak, tanpa sumber luar (huruf memakai
 font sistem perangkat, bukan Google Fonts).
@@ -31,16 +31,11 @@ python3 tools/build.py
 Dengan begitu halaman web dan JSON untuk aplikasi selalu sama isinya. `index.html` dan `404.html`
 disunting langsung.
 
-## Wajib sebelum terbit: isi email kontak
+## Email kontak
 
-Semua halaman memakai placeholder `[EMAIL KONTAK]`. Ganti di `tools/content.py` (konstanta `CONTACT`),
-jalankan `python3 tools/build.py`, lalu pastikan tidak ada yang tersisa:
-
-```sh
-grep -rn "EMAIL KONTAK" . --exclude-dir=.git
-```
-
-Google mewajibkan kebijakan privasi memuat kontak yang aktif.
+Email kontak di semua halaman: `halo@muslimadaily.web.id` (konstanta `CONTACT` di `tools/content.py`).
+Setelah mengubahnya, jalankan `python3 tools/build.py`. Google mewajibkan kebijakan privasi memuat
+kontak yang aktif, jadi pastikan kotak surat ini benar-benar menerima email (record MX di DNS).
 
 ## Menerbitkan di GitHub Pages (langkah pemilik)
 
@@ -53,28 +48,36 @@ Google mewajibkan kebijakan privasi memuat kontak yang aktif.
 3. Di GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, pilih branch
    `main` dan folder `/ (root)`, lalu **Save**.
 4. Masih di **Settings → Pages**, kolom **Custom domain** seharusnya sudah terisi
-   `muslimadaily.hensatekno.com` dari berkas `CNAME`. Kalau kosong, isi lalu **Save**.
-5. Di pengelola DNS domain `hensatekno.com`, tambahkan record:
+   `muslimadaily.web.id` dari berkas `CNAME`. Kalau kosong, isi lalu **Save**.
+5. Di pengelola DNS domain `muslimadaily.web.id`, tambahkan record. `muslimadaily.web.id` adalah
+   **domain apex** (`web.id` hanya sufiks), jadi `CNAME` tidak bisa dipasang di apex. Pakai record A dan
+   AAAA ke IP GitHub Pages:
 
    | Tipe | Nama/Host | Nilai |
    |---|---|---|
-   | `CNAME` | `muslimadaily` | `<github-user>.github.io` |
+   | `A` | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+   | `AAAA` | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+   | `CNAME` | `www` | `<github-user>.github.io` (disarankan; GitHub mengalihkan `www` ke apex) |
 
-   (Tanpa nama repo di nilai. Kalau DNS memakai proxy, misalnya Cloudflare, matikan proxy/oranye untuk
-   record ini supaya GitHub bisa menerbitkan sertifikat HTTPS.)
+   Atau, bila pengelola DNS mendukung, record `ALIAS`/`ANAME` dari `@` ke `<github-user>.github.io`
+   sebagai ganti A/AAAA. **Cek di pengelola DNS** dan cocokkan IP dengan dokumentasi GitHub Pages terbaru
+   ("Managing a custom domain"). Jangan hapus record MX/TXT untuk email dan verifikasi. Kalau DNS memakai
+   proxy, misalnya Cloudflare, matikan proxy/oranye untuk record ini supaya GitHub bisa menerbitkan
+   sertifikat HTTPS.
 6. Tunggu DNS menyebar dan pemeriksaan DNS di **Settings → Pages** berhasil, lalu centang
    **Enforce HTTPS** (bisa perlu menunggu sertifikat terbit, biasanya beberapa menit sampai sejam).
-7. Disarankan: verifikasi domain `hensatekno.com` di **Settings (akun) → Pages → Verified domains**
-   agar subdomain tidak bisa diklaim repo lain.
-8. Cek: https://muslimadaily.hensatekno.com, `/privasi.html`, `/privacy.html`, `/syarat.html`,
+7. Disarankan: verifikasi domain `muslimadaily.web.id` di **Settings (akun) → Pages → Verified domains**
+   agar domain tidak bisa diklaim repo lain.
+8. Cek: https://muslimadaily.web.id, `/privasi.html`, `/privacy.html`, `/syarat.html`,
    `/terms.html`, dan halaman acak (harus tampil 404 MuslimaDaily).
 
 ## Untuk layar persetujuan OAuth Google
 
-- Application home page: `https://muslimadaily.hensatekno.com/`
-- Privacy policy: `https://muslimadaily.hensatekno.com/privacy.html` (versi ID: `/privasi.html`)
-- Terms of service: `https://muslimadaily.hensatekno.com/terms.html` (versi ID: `/syarat.html`)
-- Authorized domain: `hensatekno.com` (verifikasi kepemilikan lewat Google Search Console)
+- Application home page: `https://muslimadaily.web.id/`
+- Privacy policy: `https://muslimadaily.web.id/privacy.html` (versi ID: `/privasi.html`)
+- Terms of service: `https://muslimadaily.web.id/terms.html` (versi ID: `/syarat.html`)
+- Authorized domain: `muslimadaily.web.id` (`web.id` adalah sufiks domain Indonesia; verifikasi
+  kepemilikan `muslimadaily.web.id` lewat Google Search Console)
 
 Kebijakan privasi sudah memuat pernyataan Limited Use Google API dan tautan ke
 Google API Services User Data Policy.

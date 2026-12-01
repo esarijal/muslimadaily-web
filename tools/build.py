@@ -133,7 +133,7 @@ def footer():
       <a href="privacy.html" lang="en">Privacy Policy</a>
       <a href="terms.html" lang="en">Terms of Use</a>
     </nav>
-    <p>&copy; 2026 Hensatekno · MuslimaDaily</p>
+    <p>&copy; 2026 PT Hensa Teknologi Berkah · MuslimaDaily</p>
   </div>
 </footer>"""
 
@@ -150,7 +150,7 @@ def doc_main(lang, heading, sections):
         for s in sections
     )
     return """<h1>{heading}</h1>
-<p class="meta">MuslimaDaily · Hensatekno · {effective}</p>
+<p class="meta">MuslimaDaily · PT Hensa Teknologi Berkah · {effective}</p>
 <nav class="toc" aria-label="{contents}">
   <p class="toc-title">{contents}</p>
   <ol>
