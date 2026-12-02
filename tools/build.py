@@ -93,7 +93,7 @@ def page(lang, title, description, switch_href, main, home_href="index.html"):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · MuslimaDaily</title>
 <meta name="description" content="{description}">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="style.css">
@@ -177,7 +177,7 @@ def main():
     write("privacy.html", page(
         "en", "Privacy Policy",
         "MuslimaDaily privacy policy: your data stays on your phone, no account, no ads.",
-        "privasi.html", doc_main("en", "Privacy Policy", c.PRIVACY_EN)))
+        "privasi.html", doc_main("en", "Privacy Policy", c.PRIVACY_EN), home_href="en.html"))
     write("syarat.html", page(
         "id", "Syarat Penggunaan",
         "Syarat penggunaan aplikasi MuslimaDaily.",
@@ -185,7 +185,7 @@ def main():
     write("terms.html", page(
         "en", "Terms of Use",
         "Terms of use for the MuslimaDaily app.",
-        "syarat.html", doc_main("en", "Terms of Use", c.TERMS_EN)))
+        "syarat.html", doc_main("en", "Terms of Use", c.TERMS_EN), home_href="en.html"))
     for lang, data in (("id", c.PRIVACY_ID), ("en", c.PRIVACY_EN)):
         write("app-content/privacy_%s.json" % lang,
               json.dumps(data, ensure_ascii=False, indent=2) + "\n")

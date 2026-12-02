@@ -11,7 +11,8 @@ font sistem perangkat, bukan Google Fonts).
 
 | Berkas | Isi |
 |---|---|
-| `index.html` | Beranda dwibahasa (ID, lalu bagian `#en`) |
+| `index.html`, `en.html` | Beranda ID / EN (disunting langsung; jaga keduanya tetap sejajar) |
+| `img/shots/`, `img/muslimah.webp` | Tangkapan layar aplikasi (dipotong dari aset Play Store) dan ilustrasi beranda |
 | `privasi.html`, `privacy.html` | Kebijakan privasi ID / EN |
 | `syarat.html`, `terms.html` | Syarat penggunaan ID / EN |
 | `app-content/privacy_id.json`, `privacy_en.json` | Teks kebijakan privasi yang sama untuk ditampilkan aplikasi secara offline: array `{"title", "body"}`; paragraf dipisah `\n\n`, butir diawali `• ` |
@@ -28,8 +29,8 @@ langsung. Ubah `tools/content.py`, lalu jalankan (Python 3, hanya pustaka standa
 python3 tools/build.py
 ```
 
-Dengan begitu halaman web dan JSON untuk aplikasi selalu sama isinya. `index.html` dan `404.html`
-disunting langsung.
+Dengan begitu halaman web dan JSON untuk aplikasi selalu sama isinya. `index.html`, `en.html`, dan
+`404.html` disunting langsung.
 
 ## Email kontak
 
