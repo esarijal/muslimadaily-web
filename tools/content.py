@@ -284,12 +284,6 @@ TERMS_ID = [
         ),
     },
     {
-        "title": "Donasi",
-        "body": (
-            "Donasi bersifat sukarela. Semua fitur tetap sama, kamu berdonasi atau tidak. Donasi yang sudah dibayarkan tidak dapat dikembalikan. Pembayaran diproses oleh pihak penyedia pembayaran atau layanan yang kamu pilih, sesuai ketentuan mereka."
-        ),
-    },
-    {
         "title": "Data dan cadangan",
         "body": (
             "Datamu disimpan di HP kamu sendiri. Kamu bertanggung jawab membuat dan menjaga cadanganmu. Kami tidak menyimpan salinan datamu, jadi kami tidak bisa memulihkan data yang hilang, misalnya karena HP rusak, aplikasi dicopot, atau PIN terlupa tanpa cadangan.\n\n"
@@ -344,12 +338,6 @@ TERMS_EN = [
         "title": "Not a medical tool",
         "body": (
             "MuslimaDaily's menstrual and nifas tracker is made for worship purposes, not for diagnosis, treatment, or contraception. For health concerns, please consult a doctor or midwife."
-        ),
-    },
-    {
-        "title": "Donations",
-        "body": (
-            "Donations are voluntary. Every feature stays the same whether you donate or not. Donations that have been paid are non-refundable. Payments are processed by the payment provider or service you choose, under their terms."
         ),
     },
     {
