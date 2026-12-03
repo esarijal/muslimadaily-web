@@ -6,7 +6,8 @@
   var API_KEY = "AIzaSyAuBnOcojt-aQAAzHFdUfRhTpPgzyoizp0";
   var BASE = "projects/" + PROJECT + "/databases/(default)/documents";
   var URL = "https://firestore.googleapis.com/v1/" + BASE + ":commit?key=" + API_KEY;
-  var EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  // Tanpa "/" karena email dipakai sebagai ID dokumen.
+  var EMAIL = /^[^@\s\/]+@[^@\s\/]+\.[^@\s\/]+$/;
   var lang = document.documentElement.lang === "en" ? "en" : "id";
   var T = {
     id: {
@@ -25,20 +26,12 @@
     }
   }[lang];
 
-  function randomId() {
-    var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
-    var bytes = new Uint8Array(20);
-    crypto.getRandomValues(bytes);
-    var id = "";
-    for (var i = 0; i < bytes.length; i++) id += chars[bytes[i] % chars.length];
-    return id;
-  }
-
   function send(email, platform) {
     var body = {
       writes: [{
         update: {
-          name: BASE + "/waitlist/" + randomId(),
+          // ID dokumen = email: email yang sama tidak bisa masuk dua kali.
+          name: BASE + "/waitlist/" + email,
           fields: {
             email: { stringValue: email },
             platform: { stringValue: platform },
@@ -54,7 +47,8 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body)
     }).then(function (res) {
-      if (!res.ok) throw new Error("HTTP " + res.status);
+      // 409 = email ini sudah terdaftar; bagi pengunjung itu tetap berhasil.
+      if (!res.ok && res.status !== 409) throw new Error("HTTP " + res.status);
     });
   }
 
