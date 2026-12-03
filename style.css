@@ -928,3 +928,194 @@ section {
 .cta .waitlist .wl-note { color: var(--muted); }
 .cta .waitlist .wl-status.ok { color: var(--sage-deep); }
 .cta .waitlist .wl-status.err { color: #b3261e; }
+
+/* ============ Ponsel ============
+   Chrome Android memperkecil seluruh halaman bila ada elemen yang lebih lebar dari layar.
+   Jadi: tidak boleh ada yang meluber, dan tata letak dirapatkan untuk layar 360px. */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.cta {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.cta > div,
+.hero2-grid > div,
+.feature > div {
+  min-width: 0;
+}
+
+@media (min-width: 44rem) {
+  .cta {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+@media (max-width: 45.99rem) {
+  .wrap-wide {
+    padding: 0 16px;
+  }
+
+  .home h2 {
+    font-size: 1.65rem;
+  }
+
+  /* Hero */
+  .hero2 {
+    padding: 1.5rem 0 3rem;
+  }
+
+  .hero2 h1 {
+    font-size: 2.15rem;
+  }
+
+  .hero2 .lead {
+    font-size: 1.05rem;
+  }
+
+  .chips {
+    margin-bottom: 1.1rem;
+  }
+
+  .chips li {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.7rem;
+  }
+
+  .stores {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .store {
+    justify-content: center;
+    padding: 0.55rem 0.6rem;
+  }
+
+  .waitlist {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .hero-art {
+    max-width: 300px;
+    min-height: 290px;
+  }
+
+  .hero-art .phone {
+    top: 50px;
+    width: 44%;
+  }
+
+  /* Fitur: teks dulu, gambar sesudahnya, lebih ringkas */
+  .features2 {
+    padding-top: 2rem;
+  }
+
+  .feature {
+    gap: 1.25rem;
+    margin: 0 0 1.25rem;
+    padding: 1.4rem 1.25rem 1.6rem;
+    border-radius: 24px;
+  }
+
+  .feature:first-of-type {
+    margin-top: 1.75rem !important;
+  }
+
+  .feature .feature-media {
+    order: 2;
+  }
+
+  .feature-media .phone {
+    flex-basis: 175px;
+  }
+
+  .feature .icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+  }
+
+  .feature h3 {
+    font-size: 1.45rem;
+  }
+
+  /* Kartu kecil: ikon di kiri */
+  .mini-grid {
+    gap: 10px;
+    margin-bottom: 2rem;
+  }
+
+  .mini {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    padding: 1rem 1.1rem;
+    border-radius: 20px;
+  }
+
+  .mini .emoji {
+    grid-row: span 2;
+    font-size: 1.7rem;
+    margin: 0.15rem 0 0;
+  }
+
+  /* Galeri */
+  .gallery {
+    padding: 2.25rem 0 2.5rem;
+  }
+
+  .gallery-row {
+    gap: 14px;
+    padding: 1rem 16px 1.75rem;
+  }
+
+  .gallery-row li {
+    flex-basis: 150px;
+  }
+
+  /* Privasi, kutipan, ajakan */
+  .promise2 {
+    margin: 2rem 0;
+    padding: 1.5rem 1.25rem;
+    border-radius: 24px;
+  }
+
+  .promise2 svg {
+    width: 76px;
+    height: 76px;
+  }
+
+  .quote {
+    margin-bottom: 2rem;
+    padding: 1.75rem 1.25rem 1.5rem;
+    border-radius: 24px;
+  }
+
+  .note {
+    margin-bottom: 2rem;
+  }
+
+  .cta {
+    margin-bottom: 2rem;
+    padding: 1.75rem 1.1rem;
+    border-radius: 28px;
+  }
+
+  .cta img {
+    width: 120px;
+  }
+}
+
+/* fieldset bawaan browser punya min-inline-size: min-content, sehingga form tidak bisa
+   menyempit di bawah ~347px dan meluber di layar 360px. */
+.waitlist,
+.wl-platform {
+  min-width: 0;
+  min-inline-size: 0;
+}
