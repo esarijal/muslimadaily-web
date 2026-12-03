@@ -8,8 +8,10 @@ syarat.html, terms.html, dan app-content/privacy_*.json.
 Format body: paragraf dipisah "\n\n"; baris butir diawali "• ".
 """
 
-EFFECTIVE_ID = "28 November 2026"
-EFFECTIVE_EN = "28 November 2026"
+EFFECTIVE_ID = "3 Desember 2026"
+EFFECTIVE_EN = "3 December 2026"
+TERMS_EFFECTIVE_ID = "28 November 2026"
+TERMS_EFFECTIVE_EN = "28 November 2026"
 CONTACT = "halo@muslimadaily.web.id"
 GOOGLE_POLICY_URL = "https://developers.google.com/terms/api-services-user-data-policy"
 
@@ -41,6 +43,18 @@ PRIVACY_ID = [
             "MuslimaDaily dikembangkan oleh PT Hensa Teknologi Berkah (Hensatekno). Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.web.id. Situs ini di-hosting GitHub Pages, yang mencatat alamat IP pengunjung untuk keperluan teknis. Situs ini tidak memakai cookie, analitik, atau pelacak.\n\n"
             "Kontak: " + CONTACT + "\n\n"
             "Berlaku sejak: " + EFFECTIVE_ID
+        ),
+    },
+    {
+        "title": "Daftar tunggu di situs",
+        "body": (
+            "Di situs ini kamu bisa mendaftar untuk dikabari saat MuslimaDaily tersedia di Google Play atau App Store. Ini terpisah dari aplikasi dan bersifat pilihan.\n\n"
+            "• Yang disimpan: alamat email, pilihan Android atau iPhone, bahasa halaman, dan waktu pendaftaran.\n"
+            "• Tempat penyimpanan: Google Cloud Firestore (bagian dari Firebase milik Google), di proyek Firebase kami. Hanya kami yang bisa membacanya.\n"
+            "• Untuk apa: hanya untuk mengirim kabar bahwa aplikasi sudah tersedia. Tidak untuk iklan, tidak dijual, dan tidak dibagikan ke pihak lain.\n"
+            "• Berapa lama: kami hapus setelah kabar itu terkirim, paling lambat 12 bulan setelah kamu mendaftar.\n"
+            "• Mau dihapus lebih cepat? Kirim email ke " + CONTACT + " dari alamat yang kamu daftarkan.\n\n"
+            "Email daftar tunggu tidak terhubung dengan aplikasi atau catatanmu di dalamnya."
         ),
     },
     {
@@ -107,7 +121,19 @@ PRIVACY_ID = [
     {
         "title": "Anak-anak",
         "body": (
-            "MuslimaDaily ditujukan untuk muslimah yang sudah baligh dan tidak ditujukan untuk anak di bawah 13 tahun. Aplikasi tidak meminta nama, email, atau identitas siapa pun, dan kami tidak mengumpulkan data pribadi dari pengguna mana pun, termasuk anak-anak."
+            "MuslimaDaily ditujukan untuk muslimah yang sudah baligh dan tidak ditujukan untuk anak di bawah 13 tahun. Aplikasi tidak meminta nama, email, atau identitas siapa pun, dan kami tidak mengumpulkan data pribadi dari pengguna aplikasi, termasuk anak-anak. Satu-satunya data pribadi yang kami terima adalah email yang kamu daftarkan sendiri di daftar tunggu situs."
+        ),
+    },
+    {
+        "title": "Dasar pemrosesan dan hak-hakmu",
+        "body": (
+            "Bagian ini untuk kamu yang tinggal di Uni Eropa, Inggris, atau negara lain dengan aturan perlindungan data serupa, termasuk UU Pelindungan Data Pribadi di Indonesia.\n\n"
+            "• Pengendali data: PT Hensa Teknologi Berkah, untuk koneksi yang dijelaskan di bagian Koneksi internet dan untuk email daftar tunggu di situs. Catatan haid, nifas, qada, dan ibadahmu tidak kami proses sama sekali, karena tidak pernah sampai ke kami.\n"
+            "• Data kesehatan: catatan haid dan nifas termasuk data sensitif. Data ini hanya diolah di HP kamu, dan hanya keluar dari HP ke penyimpanan milikmu kalau kamu sendiri membuat cadangan.\n"
+            "• Dasar pemrosesan: menjalankan layanan yang kamu minta (mengambil jadwal salat untuk lokasimu, mengirim pengumuman), dan persetujuanmu untuk izin lokasi dan notifikasi serta untuk daftar tunggu. Persetujuan izin bisa kamu cabut kapan saja di pengaturan HP; untuk daftar tunggu, hubungi kami.\n"
+            "• Hak-hakmu: meminta akses, pembetulan, penghapusan, pembatasan, dan pemindahan data, serta menolak pemrosesan. Karena datamu ada di HP dan penyimpananmu sendiri, sebagian besar hak ini bisa langsung kamu jalankan: ubah atau hapus catatan di aplikasi, simpan cadangan ke berkas, atau ikuti cara di bagian Menghapus data. Untuk hal lain, hubungi kami di " + CONTACT + ".\n"
+            "• Pengaduan: kamu juga berhak mengadu ke otoritas perlindungan data di negaramu.\n"
+            "• Penyedia pihak ketiga (Google untuk Firebase dan Google Drive, Apple untuk iCloud, Aladhan, MyQuran, dan GitHub untuk situs ini) bisa memproses data di luar negaramu, termasuk di Amerika Serikat, sesuai kebijakan privasi masing-masing."
         ),
     },
     {
@@ -158,6 +184,18 @@ PRIVACY_EN = [
             "MuslimaDaily is developed by PT Hensa Teknologi Berkah (Hensatekno). This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.web.id. This site is hosted on GitHub Pages, which logs visitors' IP addresses for technical purposes. The site uses no cookies, analytics, or trackers.\n\n"
             "Contact: " + CONTACT + "\n\n"
             "Effective date: " + EFFECTIVE_EN
+        ),
+    },
+    {
+        "title": "Website waiting list",
+        "body": (
+            "On this website you can sign up to be told when MuslimaDaily is available on Google Play or the App Store. This is separate from the app and optional.\n\n"
+            "• What is stored: your email address, your choice of Android or iPhone, the page language, and the time you signed up.\n"
+            "• Where: Google Cloud Firestore (part of Google's Firebase), in our Firebase project. Only we can read it.\n"
+            "• What for: only to tell you the app is available. Not for ads, not sold, and not shared with anyone else.\n"
+            "• How long: we delete it after that message is sent, and at the latest 12 months after you sign up.\n"
+            "• Want it deleted sooner? Email " + CONTACT + " from the address you signed up with.\n\n"
+            "Your waiting-list email is not linked to the app or to any records in it."
         ),
     },
     {
@@ -223,7 +261,19 @@ PRIVACY_EN = [
     {
         "title": "Children",
         "body": (
-            "MuslimaDaily is meant for Muslim women who have reached puberty and is not directed at children under 13. The app does not ask anyone for a name, email, or identity, and we do not collect personal data from any user, including children."
+            "MuslimaDaily is meant for Muslim women who have reached puberty and is not directed at children under 13. The app does not ask anyone for a name, email, or identity, and we do not collect personal data from app users, including children. The only personal data we receive is an email address you choose to enter on the website's waiting list."
+        ),
+    },
+    {
+        "title": "Legal basis and your rights",
+        "body": (
+            "This section is for you if you live in the European Union, the United Kingdom, or another country with similar data protection rules, including Indonesia's Personal Data Protection Law.\n\n"
+            "• Data controller: PT Hensa Teknologi Berkah, for the connections described under Internet connections and for the website waiting list. We do not process your period, postpartum, qada, or worship records at all, because they never reach us.\n"
+            "• Health data: period and postpartum records are sensitive data. They are processed only on your phone, and only leave it for storage you own when you make a backup yourself.\n"
+            "• Legal basis: providing the service you ask for (fetching prayer times for your location, sending announcements), and your consent for location and notification permissions and for the waiting list. You can withdraw permission consent at any time in your phone's settings; for the waiting list, contact us.\n"
+            "• Your rights: to request access, correction, deletion, restriction, and portability of your data, and to object to processing. Because your data stays on your phone and in your own storage, you can exercise most of these rights directly: edit or delete records in the app, save a backup to a file, or follow the steps under Deleting your data. For anything else, contact us at " + CONTACT + ".\n"
+            "• Complaints: you also have the right to complain to the data protection authority in your country.\n"
+            "• Third-party providers (Google for Firebase and Google Drive, Apple for iCloud, Aladhan, MyQuran, and GitHub for this website) may process data outside your country, including in the United States, under their own privacy policies."
         ),
     },
     {
@@ -260,7 +310,7 @@ TERMS_ID = [
         "title": "Tentang syarat ini",
         "body": (
             "Dengan memasang atau memakai MuslimaDaily, kamu menyetujui syarat ini. MuslimaDaily dikembangkan oleh PT Hensa Teknologi Berkah (Hensatekno).\n\n"
-            "Berlaku sejak: " + EFFECTIVE_ID
+            "Berlaku sejak: " + TERMS_EFFECTIVE_ID
         ),
     },
     {
@@ -317,7 +367,7 @@ TERMS_EN = [
         "title": "About these terms",
         "body": (
             "By installing or using MuslimaDaily, you agree to these terms. MuslimaDaily is developed by PT Hensa Teknologi Berkah (Hensatekno).\n\n"
-            "Effective date: " + EFFECTIVE_EN
+            "Effective date: " + TERMS_EFFECTIVE_EN
         ),
     },
     {

@@ -68,6 +68,7 @@ STRINGS = {
         "switch_label": "English",
         "contents": "Isi halaman",
         "effective": "Berlaku sejak " + c.EFFECTIVE_ID,
+        "terms_effective": "Berlaku sejak " + c.TERMS_EFFECTIVE_ID,
         "footer_note": "Gratis, tanpa iklan, tanpa akun.",
     },
     "en": {
@@ -79,6 +80,7 @@ STRINGS = {
         "switch_label": "Bahasa Indonesia",
         "contents": "On this page",
         "effective": "Effective " + c.EFFECTIVE_EN,
+        "terms_effective": "Effective " + c.TERMS_EFFECTIVE_EN,
         "footer_note": "Free, ad-free, no account.",
     },
 }
@@ -138,8 +140,9 @@ def footer():
 </footer>"""
 
 
-def doc_main(lang, heading, sections):
+def doc_main(lang, heading, sections, terms=False):
     t = STRINGS[lang]
+    effective = t["terms_effective" if terms else "effective"]
     toc = "\n".join(
         '    <li><a href="#%s">%s</a></li>' % (slug(s["title"]), html.escape(s["title"]))
         for s in sections
@@ -157,7 +160,7 @@ def doc_main(lang, heading, sections):
 {toc}
   </ol>
 </nav>
-{secs}""".format(heading=html.escape(heading), effective=t["effective"],
+{secs}""".format(heading=html.escape(heading), effective=effective,
                  contents=t["contents"], toc=toc, secs=secs)
 
 
@@ -181,11 +184,11 @@ def main():
     write("syarat.html", page(
         "id", "Syarat Penggunaan",
         "Syarat penggunaan aplikasi MuslimaDaily.",
-        "terms.html", doc_main("id", "Syarat Penggunaan", c.TERMS_ID)))
+        "terms.html", doc_main("id", "Syarat Penggunaan", c.TERMS_ID, terms=True)))
     write("terms.html", page(
         "en", "Terms of Use",
         "Terms of use for the MuslimaDaily app.",
-        "syarat.html", doc_main("en", "Terms of Use", c.TERMS_EN), home_href="en.html"))
+        "syarat.html", doc_main("en", "Terms of Use", c.TERMS_EN, terms=True), home_href="en.html"))
     for lang, data in (("id", c.PRIVACY_ID), ("en", c.PRIVACY_EN)):
         write("app-content/privacy_%s.json" % lang,
               json.dumps(data, ensure_ascii=False, indent=2) + "\n")

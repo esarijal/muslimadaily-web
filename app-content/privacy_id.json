@@ -5,7 +5,11 @@
   },
   {
     "title": "Siapa kami",
-    "body": "MuslimaDaily dikembangkan oleh PT Hensa Teknologi Berkah (Hensatekno). Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.web.id. Situs ini di-hosting GitHub Pages, yang mencatat alamat IP pengunjung untuk keperluan teknis. Situs ini tidak memakai cookie, analitik, atau pelacak.\n\nKontak: halo@muslimadaily.web.id\n\nBerlaku sejak: 28 November 2026"
+    "body": "MuslimaDaily dikembangkan oleh PT Hensa Teknologi Berkah (Hensatekno). Kebijakan ini berlaku untuk aplikasi MuslimaDaily di Android dan iOS, serta situs muslimadaily.web.id. Situs ini di-hosting GitHub Pages, yang mencatat alamat IP pengunjung untuk keperluan teknis. Situs ini tidak memakai cookie, analitik, atau pelacak.\n\nKontak: halo@muslimadaily.web.id\n\nBerlaku sejak: 3 Desember 2026"
+  },
+  {
+    "title": "Daftar tunggu di situs",
+    "body": "Di situs ini kamu bisa mendaftar untuk dikabari saat MuslimaDaily tersedia di Google Play atau App Store. Ini terpisah dari aplikasi dan bersifat pilihan.\n\n• Yang disimpan: alamat email, pilihan Android atau iPhone, bahasa halaman, dan waktu pendaftaran.\n• Tempat penyimpanan: Google Cloud Firestore (bagian dari Firebase milik Google), di proyek Firebase kami. Hanya kami yang bisa membacanya.\n• Untuk apa: hanya untuk mengirim kabar bahwa aplikasi sudah tersedia. Tidak untuk iklan, tidak dijual, dan tidak dibagikan ke pihak lain.\n• Berapa lama: kami hapus setelah kabar itu terkirim, paling lambat 12 bulan setelah kamu mendaftar.\n• Mau dihapus lebih cepat? Kirim email ke halo@muslimadaily.web.id dari alamat yang kamu daftarkan.\n\nEmail daftar tunggu tidak terhubung dengan aplikasi atau catatanmu di dalamnya."
   },
   {
     "title": "Data yang tersimpan di HP kamu",
@@ -33,7 +37,11 @@
   },
   {
     "title": "Anak-anak",
-    "body": "MuslimaDaily ditujukan untuk muslimah yang sudah baligh dan tidak ditujukan untuk anak di bawah 13 tahun. Aplikasi tidak meminta nama, email, atau identitas siapa pun, dan kami tidak mengumpulkan data pribadi dari pengguna mana pun, termasuk anak-anak."
+    "body": "MuslimaDaily ditujukan untuk muslimah yang sudah baligh dan tidak ditujukan untuk anak di bawah 13 tahun. Aplikasi tidak meminta nama, email, atau identitas siapa pun, dan kami tidak mengumpulkan data pribadi dari pengguna aplikasi, termasuk anak-anak. Satu-satunya data pribadi yang kami terima adalah email yang kamu daftarkan sendiri di daftar tunggu situs."
+  },
+  {
+    "title": "Dasar pemrosesan dan hak-hakmu",
+    "body": "Bagian ini untuk kamu yang tinggal di Uni Eropa, Inggris, atau negara lain dengan aturan perlindungan data serupa, termasuk UU Pelindungan Data Pribadi di Indonesia.\n\n• Pengendali data: PT Hensa Teknologi Berkah, untuk koneksi yang dijelaskan di bagian Koneksi internet dan untuk email daftar tunggu di situs. Catatan haid, nifas, qada, dan ibadahmu tidak kami proses sama sekali, karena tidak pernah sampai ke kami.\n• Data kesehatan: catatan haid dan nifas termasuk data sensitif. Data ini hanya diolah di HP kamu, dan hanya keluar dari HP ke penyimpanan milikmu kalau kamu sendiri membuat cadangan.\n• Dasar pemrosesan: menjalankan layanan yang kamu minta (mengambil jadwal salat untuk lokasimu, mengirim pengumuman), dan persetujuanmu untuk izin lokasi dan notifikasi serta untuk daftar tunggu. Persetujuan izin bisa kamu cabut kapan saja di pengaturan HP; untuk daftar tunggu, hubungi kami.\n• Hak-hakmu: meminta akses, pembetulan, penghapusan, pembatasan, dan pemindahan data, serta menolak pemrosesan. Karena datamu ada di HP dan penyimpananmu sendiri, sebagian besar hak ini bisa langsung kamu jalankan: ubah atau hapus catatan di aplikasi, simpan cadangan ke berkas, atau ikuti cara di bagian Menghapus data. Untuk hal lain, hubungi kami di halo@muslimadaily.web.id.\n• Pengaduan: kamu juga berhak mengadu ke otoritas perlindungan data di negaramu.\n• Penyedia pihak ketiga (Google untuk Firebase dan Google Drive, Apple untuk iCloud, Aladhan, MyQuran, dan GitHub untuk situs ini) bisa memproses data di luar negaramu, termasuk di Amerika Serikat, sesuai kebijakan privasi masing-masing."
   },
   {
     "title": "Menghapus data",
