@@ -794,3 +794,137 @@ section {
     50% { transform: rotate(6deg) translateY(-10px); }
   }
 }
+
+/* Daftar tunggu: tombol toko + formulir email berdampingan */
+.get-app {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem 1.5rem;
+}
+
+.waitlist {
+  flex: 1 1 18rem;
+  max-width: 26rem;
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.wl-title {
+  margin: 0 0 0.6rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.wl-row {
+  display: flex;
+  gap: 8px;
+}
+
+.waitlist input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--text);
+  font: inherit;
+}
+
+.waitlist button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: var(--rose);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.waitlist button:hover { background: var(--rose-deep); }
+.waitlist button:disabled { opacity: 0.6; cursor: default; }
+
+.waitlist input:focus-visible,
+.waitlist button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.wl-platform {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  border: 0;
+  font-size: 0.95rem;
+}
+
+.wl-platform legend {
+  float: left;
+  margin-right: 4px;
+  padding: 0;
+  color: var(--muted);
+}
+
+.wl-platform label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.wl-platform input { accent-color: var(--rose); width: 18px; height: 18px; margin: 0; }
+
+.wl-status:empty { display: none; }
+.wl-status { margin: 0.4rem 0 0; font-size: 0.95rem; font-weight: 600; }
+.wl-status.ok { color: var(--sage-deep); }
+.wl-status.err { color: #b3261e; }
+
+.wl-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.waitlist.done .wl-row,
+.waitlist.done .wl-platform { display: none; }
+
+.wl-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Di blok ajakan (latar mawar), teks .cta p jangan menimpa warna kartu */
+.cta .waitlist p { color: var(--text); }
+.cta .waitlist .wl-title { color: var(--heading); }
+.cta .waitlist .wl-note { color: var(--muted); }
+.cta .waitlist .wl-status.ok { color: var(--sage-deep); }
+.cta .waitlist .wl-status.err { color: #b3261e; }

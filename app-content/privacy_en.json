@@ -5,7 +5,11 @@
   },
   {
     "title": "Who we are",
-    "body": "MuslimaDaily is developed by PT Hensa Teknologi Berkah (Hensatekno). This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.web.id. This site is hosted on GitHub Pages, which logs visitors' IP addresses for technical purposes. The site uses no cookies, analytics, or trackers.\n\nContact: halo@muslimadaily.web.id\n\nEffective date: 28 November 2026"
+    "body": "MuslimaDaily is developed by PT Hensa Teknologi Berkah (Hensatekno). This policy applies to the MuslimaDaily app on Android and iOS, and to the website muslimadaily.web.id. This site is hosted on GitHub Pages, which logs visitors' IP addresses for technical purposes. The site uses no cookies, analytics, or trackers.\n\nContact: halo@muslimadaily.web.id\n\nEffective date: 3 December 2026"
+  },
+  {
+    "title": "Website waiting list",
+    "body": "On this website you can sign up to be told when MuslimaDaily is available on Google Play or the App Store. This is separate from the app and optional.\n\n• What is stored: your email address, your choice of Android or iPhone, the page language, and the time you signed up.\n• Where: Google Cloud Firestore (part of Google's Firebase), in our Firebase project. Only we can read it.\n• What for: only to tell you the app is available. Not for ads, not sold, and not shared with anyone else.\n• How long: we delete it after that message is sent, and at the latest 12 months after you sign up.\n• Want it deleted sooner? Email halo@muslimadaily.web.id from the address you signed up with.\n\nYour waiting-list email is not linked to the app or to any records in it."
   },
   {
     "title": "Data stored on your phone",
@@ -33,7 +37,11 @@
   },
   {
     "title": "Children",
-    "body": "MuslimaDaily is meant for Muslim women who have reached puberty and is not directed at children under 13. The app does not ask anyone for a name, email, or identity, and we do not collect personal data from any user, including children."
+    "body": "MuslimaDaily is meant for Muslim women who have reached puberty and is not directed at children under 13. The app does not ask anyone for a name, email, or identity, and we do not collect personal data from app users, including children. The only personal data we receive is an email address you choose to enter on the website's waiting list."
+  },
+  {
+    "title": "Legal basis and your rights",
+    "body": "This section is for you if you live in the European Union, the United Kingdom, or another country with similar data protection rules, including Indonesia's Personal Data Protection Law.\n\n• Data controller: PT Hensa Teknologi Berkah, for the connections described under Internet connections and for the website waiting list. We do not process your period, postpartum, qada, or worship records at all, because they never reach us.\n• Health data: period and postpartum records are sensitive data. They are processed only on your phone, and only leave it for storage you own when you make a backup yourself.\n• Legal basis: providing the service you ask for (fetching prayer times for your location, sending announcements), and your consent for location and notification permissions and for the waiting list. You can withdraw permission consent at any time in your phone's settings; for the waiting list, contact us.\n• Your rights: to request access, correction, deletion, restriction, and portability of your data, and to object to processing. Because your data stays on your phone and in your own storage, you can exercise most of these rights directly: edit or delete records in the app, save a backup to a file, or follow the steps under Deleting your data. For anything else, contact us at halo@muslimadaily.web.id.\n• Complaints: you also have the right to complain to the data protection authority in your country.\n• Third-party providers (Google for Firebase and Google Drive, Apple for iCloud, Aladhan, MyQuran, and GitHub for this website) may process data outside your country, including in the United States, under their own privacy policies."
   },
   {
     "title": "Deleting your data",
